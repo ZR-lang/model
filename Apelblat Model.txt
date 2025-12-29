@@ -1,0 +1,7 @@
+//Nonlinear regression: any No. of variables and parameters, any user-defined function
+Title "Apelblat-1";
+Parameters  A, B, C;
+Variable  x1, x2, y;
+Function  y=A + B*x1 + C*x2;
+Data ;
+//    x1            x2                y

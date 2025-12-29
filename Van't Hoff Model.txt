@@ -1,0 +1,7 @@
+//Nonlinear regression: any No. of variables and parameters, any user-defined function
+Title "Van’t Hoff";
+Parameters  A, B,;
+Variable  y, x;
+Function  y=A+B*x;
+Data ;
+// y        x

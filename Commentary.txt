@@ -1,0 +1,4 @@
+Van't Hoff Model: where y is the natural logarithm of solubility, and x is the reciprocal of temperature.
+Apelblat Model: where y is the natural logarithm of solubility, x1 is the reciprocal of temperature, and x2 is the natural logarithm of temperature.
+λh Model: where x is temperature and y is solubility.
+NRTL Model: where x1 denotes the molar solubility, x₂ denotes 1-x1, and x3 denotes temperature.

@@ -1,0 +1,7 @@
+//Nonlinear regression: any No. of variables and parameters, any user-defined function
+Title "λh Demo - 1";
+Parameter a1, a2;
+Variable x, y ;
+Function y=(a1/(a1-1+exp(a1*a2*(1/x-1/344.28))));
+Data;
+//x              y

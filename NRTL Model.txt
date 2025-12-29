@@ -1,0 +1,7 @@
+/Nonlinear regression: any No. of variables and parameters, any user-defined function
+Title "NRTL Demo - 1";
+Parameter g12, g21;
+Variable x1, x2, x3, y;
+Function y=(x2)^2*(g21/(8.314*x3)*(exp(-0.3*g21/(8.314*x3))/(x1+x2*exp(-0.3*g21/(8.314*x3))))^2+g12/(8.314*x3)*exp(-0.3*g12/(8.314*x3))/(x2+x1*exp(-0.3*g12/(8.314*x3)))^2);
+Data;
+//x1               x2	     x3            y
